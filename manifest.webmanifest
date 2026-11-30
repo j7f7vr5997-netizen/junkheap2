@@ -1,0 +1,18 @@
+{
+  "name": "Dishkeep — Offline Cookbook",
+  "short_name": "Dishkeep",
+  "description": "Private offline-first recipe organizer",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#FAF7F2",
+  "theme_color": "#FAF7F2",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
