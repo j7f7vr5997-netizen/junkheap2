@@ -1,0 +1,128 @@
+{
+  "_note": "Prices are placeholders; tune with tools/economy_check.py. 'milestone' = roadmap milestone that must ship it.",
+  "upgrades": [
+    {
+      "id": "tester_meter",
+      "name": "Testing meter",
+      "cost": 40,
+      "requires": [],
+      "unlocksChoice": "Test action (reveals hidden fault + 'tested' sale bonus)",
+      "effect": "Inspection card shows exact fault",
+      "milestone": 2
+    },
+    {
+      "id": "cleaning_kit",
+      "name": "Cleaning kit",
+      "cost": 30,
+      "requires": [],
+      "unlocksChoice": "Wash removable non-electronic parts",
+      "effect": "Cleaning raises cleanliness to 0.85 instead of 0.60",
+      "milestone": 2
+    },
+    {
+      "id": "parts_shelf",
+      "name": "Parts shelf",
+      "cost": 55,
+      "requires": [],
+      "unlocksChoice": "Hold parts for later repairs",
+      "effect": "Part storage 6 -> 30 slots",
+      "milestone": 2
+    },
+    {
+      "id": "security_bits",
+      "name": "Security bit set",
+      "cost": 45,
+      "requires": [],
+      "unlocksChoice": "Open security-fastener items (console, camcorder, vintage)",
+      "effect": "Dismantle/clean access to tool-gated items",
+      "milestone": 2
+    },
+    {
+      "id": "restoration_bench",
+      "name": "Restoration bench",
+      "cost": 120,
+      "requires": [
+        "tester_meter",
+        "parts_shelf"
+      ],
+      "unlocksChoice": "Repair route; shop parts purchase",
+      "effect": "Repair interaction available",
+      "milestone": 2
+    },
+    {
+      "id": "sort_bins",
+      "name": "Sorting bins",
+      "cost": 80,
+      "requires": [],
+      "unlocksChoice": "Three material bins; bulk lots",
+      "effect": "Auto-sorting of materials; +10% on lots of 10+ units of one material",
+      "milestone": 2
+    },
+    {
+      "id": "price_board",
+      "name": "Price board",
+      "cost": 50,
+      "requires": [],
+      "unlocksChoice": "See next-shift demand forecast",
+      "effect": "Shows category demand trend",
+      "milestone": 3
+    },
+    {
+      "id": "wire_stripper",
+      "name": "Wire stripper",
+      "cost": 90,
+      "requires": [
+        "sort_bins"
+      ],
+      "unlocksChoice": "'Strip wire' micro-action",
+      "effect": "Copper wire from dismantling sells x1.5",
+      "milestone": 3
+    },
+    {
+      "id": "second_table",
+      "name": "Second table",
+      "cost": 150,
+      "requires": [
+        "sort_bins"
+      ],
+      "unlocksChoice": "Queue two items at once",
+      "effect": "Workbench slots 1 -> 2",
+      "milestone": 3
+    },
+    {
+      "id": "battery_cage",
+      "name": "Certified battery cage",
+      "cost": 100,
+      "requires": [
+        "parts_shelf"
+      ],
+      "unlocksChoice": "Safe battery removal (single confirm action)",
+      "effect": "Phones/laptops become processable after battery goes to special bin",
+      "milestone": 3
+    },
+    {
+      "id": "wire_separator",
+      "name": "Wire separator",
+      "cost": 220,
+      "requires": [
+        "wire_stripper",
+        "sort_bins"
+      ],
+      "unlocksChoice": "Recycle cables into copper + plastic",
+      "effect": "Recycle yield +25%",
+      "milestone": 4
+    },
+    {
+      "id": "conveyor",
+      "name": "Conveyor",
+      "cost": 400,
+      "requires": [
+        "second_table",
+        "wire_separator"
+      ],
+      "unlocksChoice": "Automation: auto-feed recycle lot",
+      "effect": "One queued scrap lot processed per N player actions (no real-time timers)",
+      "milestone": 4
+    }
+  ]
+}

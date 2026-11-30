@@ -1,0 +1,109 @@
+{
+  "_note": "Fictional game currency (bolts). sell = what the player gets for one unit; buy = shop price (null = not sold in shop). Shop buy must be >= 2x sell to prevent buy/sell arbitrage. Materials are priced per unit; a lot's payout is summed then rounded once.",
+  "reusable": {
+    "cable": {
+      "name": "Cable",
+      "sell": 2,
+      "buy": 4
+    },
+    "speaker_driver": {
+      "name": "Speaker driver",
+      "sell": 6,
+      "buy": 12
+    },
+    "motor_small": {
+      "name": "Small motor",
+      "sell": 5,
+      "buy": 10
+    },
+    "fan_unit": {
+      "name": "Fan unit",
+      "sell": 4,
+      "buy": 8
+    },
+    "hard_drive": {
+      "name": "Hard drive",
+      "sell": 9,
+      "buy": 18
+    },
+    "ram_module": {
+      "name": "Memory module",
+      "sell": 7,
+      "buy": 14
+    },
+    "psu_unit": {
+      "name": "Power supply unit",
+      "sell": 10,
+      "buy": 20
+    },
+    "psu_small": {
+      "name": "Power adapter",
+      "sell": 3,
+      "buy": 6
+    },
+    "transformer": {
+      "name": "Transformer",
+      "sell": 5,
+      "buy": 10
+    },
+    "knob_set": {
+      "name": "Knob set",
+      "sell": 2,
+      "buy": 4
+    },
+    "lens_assembly": {
+      "name": "Lens assembly",
+      "sell": 8,
+      "buy": 16
+    },
+    "capacitor_kit": {
+      "name": "Capacitor kit",
+      "sell": 3,
+      "buy": 8
+    },
+    "screen_small": {
+      "name": "Small screen",
+      "sell": 12,
+      "buy": 24
+    },
+    "rare_chip": {
+      "name": "Vintage chip",
+      "sell": 20,
+      "buy": null
+    }
+  },
+  "materials": {
+    "copper_wire": {
+      "name": "Copper wire",
+      "sell": 1.0
+    },
+    "aluminum": {
+      "name": "Aluminum",
+      "sell": 1.5
+    },
+    "steel": {
+      "name": "Steel",
+      "sell": 0.8
+    },
+    "plastic_sorted": {
+      "name": "Sorted plastic",
+      "sell": 0.5
+    },
+    "board_lot": {
+      "name": "Circuit-board lot",
+      "sell": 3.0
+    }
+  },
+  "special": {
+    "battery_pack": {
+      "name": "Battery pack",
+      "payout": 3,
+      "note": "Specialist collection only. Never sold, never dismantled by the player."
+    },
+    "crt_tube": {
+      "name": "CRT tube",
+      "payout": 6,
+      "note": "Specialist collection only. Whole unit is routed; no teardown interaction exists."
+    }
+  }
+}

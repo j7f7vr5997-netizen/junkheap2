@@ -1,0 +1,1646 @@
+{
+  "_note": "Seed catalog v0.2. baseValue = as-is sale price at reference state (condition 0.40, cleanliness 0.20). See docs/03-items-economy.md for the value formula. 'category' groups items for the whole-item market saturation rule.",
+  "items": [
+    {
+      "id": "keyboard",
+      "name": "Keyboard",
+      "rarity": "common",
+      "weight": "S",
+      "baseValue": 8,
+      "conditionRange": [
+        0.2,
+        0.7
+      ],
+      "cleanlinessRange": [
+        0,
+        0.4
+      ],
+      "routes": [
+        "as_is",
+        "clean",
+        "dismantle",
+        "recycle"
+      ],
+      "faults": [
+        {
+          "id": "none",
+          "p": 1.0,
+          "part": null,
+          "qty": 0,
+          "label": "Just dirty"
+        }
+      ],
+      "parts": [
+        {
+          "part": "plastic_sorted",
+          "min": 2,
+          "max": 3,
+          "chance": 1.0
+        },
+        {
+          "part": "cable",
+          "min": 1,
+          "max": 1,
+          "chance": 0.9
+        },
+        {
+          "part": "board_lot",
+          "min": 1,
+          "max": 1,
+          "chance": 0.4
+        }
+      ],
+      "scrap": {
+        "plastic_sorted": 3,
+        "steel": 1
+      },
+      "fasteners": {
+        "count": 6,
+        "tool": "phillips"
+      },
+      "hazards": [],
+      "collectorInterest": "low",
+      "notes": "Tutorial item #1. Easy fasteners; cleaning visibly pays.",
+      "category": "computing"
+    },
+    {
+      "id": "power_supply",
+      "name": "Power supply",
+      "rarity": "common",
+      "weight": "S",
+      "baseValue": 12,
+      "conditionRange": [
+        0.1,
+        0.7
+      ],
+      "cleanlinessRange": [
+        0,
+        0.5
+      ],
+      "routes": [
+        "as_is",
+        "test",
+        "repair",
+        "dismantle",
+        "recycle"
+      ],
+      "faults": [
+        {
+          "id": "bad_cap",
+          "p": 0.5,
+          "part": "capacitor_kit",
+          "qty": 1,
+          "label": "Blown capacitor"
+        },
+        {
+          "id": "none",
+          "p": 0.5,
+          "part": null,
+          "qty": 0,
+          "label": "Works"
+        }
+      ],
+      "parts": [
+        {
+          "part": "transformer",
+          "min": 1,
+          "max": 1,
+          "chance": 0.7
+        },
+        {
+          "part": "copper_wire",
+          "min": 3,
+          "max": 3,
+          "chance": 1.0
+        },
+        {
+          "part": "fan_unit",
+          "min": 1,
+          "max": 1,
+          "chance": 0.6
+        },
+        {
+          "part": "cable",
+          "min": 1,
+          "max": 1,
+          "chance": 0.9
+        },
+        {
+          "part": "steel",
+          "min": 2,
+          "max": 2,
+          "chance": 1.0
+        }
+      ],
+      "scrap": {
+        "steel": 3,
+        "copper_wire": 2,
+        "plastic_sorted": 1
+      },
+      "fasteners": {
+        "count": 5,
+        "tool": "phillips"
+      },
+      "hazards": [],
+      "collectorInterest": "low",
+      "notes": "",
+      "category": "power"
+    },
+    {
+      "id": "router",
+      "name": "Wi-Fi router",
+      "rarity": "common",
+      "weight": "S",
+      "baseValue": 14,
+      "conditionRange": [
+        0.2,
+        0.8
+      ],
+      "cleanlinessRange": [
+        0.05,
+        0.5
+      ],
+      "routes": [
+        "as_is",
+        "clean",
+        "test",
+        "dismantle",
+        "recycle"
+      ],
+      "faults": [
+        {
+          "id": "bad_adapter",
+          "p": 0.35,
+          "part": "psu_small",
+          "qty": 1,
+          "label": "Dead power adapter"
+        },
+        {
+          "id": "none",
+          "p": 0.45,
+          "part": null,
+          "qty": 0,
+          "label": "Works"
+        },
+        {
+          "id": "dead_board",
+          "p": 0.2,
+          "part": null,
+          "qty": 0,
+          "label": "Dead board (not repairable)"
+        }
+      ],
+      "parts": [
+        {
+          "part": "board_lot",
+          "min": 1,
+          "max": 1,
+          "chance": 1.0
+        },
+        {
+          "part": "plastic_sorted",
+          "min": 2,
+          "max": 2,
+          "chance": 1.0
+        },
+        {
+          "part": "cable",
+          "min": 1,
+          "max": 1,
+          "chance": 0.8
+        },
+        {
+          "part": "aluminum",
+          "min": 1,
+          "max": 1,
+          "chance": 0.6
+        },
+        {
+          "part": "psu_small",
+          "min": 1,
+          "max": 1,
+          "chance": 0.9
+        }
+      ],
+      "scrap": {
+        "plastic_sorted": 2,
+        "board_lot": 1
+      },
+      "fasteners": {
+        "count": 4,
+        "tool": "phillips"
+      },
+      "hazards": [],
+      "collectorInterest": "low",
+      "notes": "Whole resale usually beats teardown; testing reveals which units are worth selling whole.",
+      "category": "networking"
+    },
+    {
+      "id": "speaker",
+      "name": "Speaker",
+      "rarity": "common",
+      "weight": "M",
+      "baseValue": 14,
+      "conditionRange": [
+        0.15,
+        0.7
+      ],
+      "cleanlinessRange": [
+        0.05,
+        0.45
+      ],
+      "routes": [
+        "as_is",
+        "clean",
+        "test",
+        "repair",
+        "dismantle",
+        "recycle"
+      ],
+      "faults": [
+        {
+          "id": "blown_driver",
+          "p": 0.5,
+          "part": "speaker_driver",
+          "qty": 1,
+          "label": "Blown driver"
+        },
+        {
+          "id": "frayed_cable",
+          "p": 0.25,
+          "part": "cable",
+          "qty": 1,
+          "label": "Frayed cable"
+        },
+        {
+          "id": "none",
+          "p": 0.25,
+          "part": null,
+          "qty": 0,
+          "label": "Works"
+        }
+      ],
+      "parts": [
+        {
+          "part": "speaker_driver",
+          "min": 1,
+          "max": 2,
+          "chance": 0.8
+        },
+        {
+          "part": "cable",
+          "min": 1,
+          "max": 1,
+          "chance": 0.9
+        },
+        {
+          "part": "copper_wire",
+          "min": 2,
+          "max": 2,
+          "chance": 1.0
+        },
+        {
+          "part": "plastic_sorted",
+          "min": 3,
+          "max": 3,
+          "chance": 1.0
+        },
+        {
+          "part": "steel",
+          "min": 1,
+          "max": 1,
+          "chance": 1.0
+        }
+      ],
+      "scrap": {
+        "plastic_sorted": 4,
+        "copper_wire": 1,
+        "steel": 1
+      },
+      "fasteners": {
+        "count": 4,
+        "tool": "phillips"
+      },
+      "hazards": [],
+      "collectorInterest": "low",
+      "notes": "Reusable driver is also the repair part for radios.",
+      "category": "audio"
+    },
+    {
+      "id": "printer",
+      "name": "Printer",
+      "rarity": "common",
+      "weight": "M",
+      "baseValue": 12,
+      "conditionRange": [
+        0.15,
+        0.6
+      ],
+      "cleanlinessRange": [
+        0.05,
+        0.4
+      ],
+      "routes": [
+        "as_is",
+        "clean",
+        "dismantle",
+        "recycle"
+      ],
+      "faults": [
+        {
+          "id": "none",
+          "p": 1.0,
+          "part": null,
+          "qty": 0,
+          "label": "Not worth repairing"
+        }
+      ],
+      "parts": [
+        {
+          "part": "motor_small",
+          "min": 2,
+          "max": 2,
+          "chance": 0.85
+        },
+        {
+          "part": "steel",
+          "min": 3,
+          "max": 3,
+          "chance": 1.0
+        },
+        {
+          "part": "plastic_sorted",
+          "min": 4,
+          "max": 4,
+          "chance": 1.0
+        },
+        {
+          "part": "board_lot",
+          "min": 1,
+          "max": 1,
+          "chance": 0.9
+        },
+        {
+          "part": "cable",
+          "min": 1,
+          "max": 1,
+          "chance": 0.8
+        }
+      ],
+      "scrap": {
+        "plastic_sorted": 5,
+        "steel": 3
+      },
+      "fasteners": {
+        "count": 10,
+        "tool": "phillips"
+      },
+      "hazards": [],
+      "collectorInterest": "low",
+      "notes": "Teardown showcase: many fasteners, strong parts. Poor as-is value.",
+      "category": "office"
+    },
+    {
+      "id": "table_radio",
+      "name": "Table radio",
+      "rarity": "common",
+      "weight": "S",
+      "baseValue": 16,
+      "conditionRange": [
+        0.15,
+        0.7
+      ],
+      "cleanlinessRange": [
+        0.05,
+        0.4
+      ],
+      "routes": [
+        "as_is",
+        "clean",
+        "test",
+        "repair",
+        "dismantle",
+        "recycle"
+      ],
+      "faults": [
+        {
+          "id": "blown_capacitor",
+          "p": 0.5,
+          "part": "capacitor_kit",
+          "qty": 1,
+          "label": "Blown capacitor"
+        },
+        {
+          "id": "dead_speaker",
+          "p": 0.25,
+          "part": "speaker_driver",
+          "qty": 1,
+          "label": "Dead speaker"
+        },
+        {
+          "id": "none",
+          "p": 0.25,
+          "part": null,
+          "qty": 0,
+          "label": "Works"
+        }
+      ],
+      "parts": [
+        {
+          "part": "speaker_driver",
+          "min": 1,
+          "max": 1,
+          "chance": 0.9
+        },
+        {
+          "part": "copper_wire",
+          "min": 2,
+          "max": 2,
+          "chance": 1.0
+        },
+        {
+          "part": "transformer",
+          "min": 1,
+          "max": 1,
+          "chance": 0.7
+        },
+        {
+          "part": "knob_set",
+          "min": 1,
+          "max": 1,
+          "chance": 1.0
+        },
+        {
+          "part": "board_lot",
+          "min": 1,
+          "max": 1,
+          "chance": 1.0
+        }
+      ],
+      "scrap": {
+        "plastic_sorted": 3,
+        "copper_wire": 1,
+        "steel": 1,
+        "board_lot": 1
+      },
+      "fasteners": {
+        "count": 5,
+        "tool": "phillips"
+      },
+      "hazards": [],
+      "collectorInterest": "low",
+      "notes": "Reference item from v0.1 wiki. Tutorial item #2.",
+      "category": "audio"
+    },
+    {
+      "id": "desk_fan",
+      "name": "Desk fan",
+      "rarity": "common",
+      "weight": "S",
+      "baseValue": 9,
+      "conditionRange": [
+        0.2,
+        0.8
+      ],
+      "cleanlinessRange": [
+        0,
+        0.3
+      ],
+      "routes": [
+        "as_is",
+        "clean",
+        "test",
+        "repair",
+        "dismantle",
+        "recycle"
+      ],
+      "faults": [
+        {
+          "id": "seized_motor",
+          "p": 0.4,
+          "part": "motor_small",
+          "qty": 1,
+          "label": "Seized motor"
+        },
+        {
+          "id": "none",
+          "p": 0.6,
+          "part": null,
+          "qty": 0,
+          "label": "Just dirty"
+        }
+      ],
+      "parts": [
+        {
+          "part": "motor_small",
+          "min": 1,
+          "max": 1,
+          "chance": 0.8
+        },
+        {
+          "part": "fan_unit",
+          "min": 1,
+          "max": 1,
+          "chance": 0.5
+        },
+        {
+          "part": "plastic_sorted",
+          "min": 2,
+          "max": 2,
+          "chance": 1.0
+        },
+        {
+          "part": "steel",
+          "min": 1,
+          "max": 1,
+          "chance": 1.0
+        },
+        {
+          "part": "cable",
+          "min": 1,
+          "max": 1,
+          "chance": 0.5
+        }
+      ],
+      "scrap": {
+        "plastic_sorted": 2,
+        "steel": 2
+      },
+      "fasteners": {
+        "count": 4,
+        "tool": "phillips"
+      },
+      "hazards": [],
+      "collectorInterest": "low",
+      "notes": "",
+      "category": "power"
+    },
+    {
+      "id": "lcd_monitor",
+      "name": "LCD monitor",
+      "rarity": "common",
+      "weight": "M",
+      "baseValue": 15,
+      "conditionRange": [
+        0.1,
+        0.6
+      ],
+      "cleanlinessRange": [
+        0.05,
+        0.4
+      ],
+      "routes": [
+        "as_is",
+        "clean",
+        "test",
+        "repair",
+        "dismantle",
+        "recycle"
+      ],
+      "faults": [
+        {
+          "id": "bad_power_board",
+          "p": 0.4,
+          "part": "psu_small",
+          "qty": 1,
+          "label": "Dead power board"
+        },
+        {
+          "id": "none",
+          "p": 0.3,
+          "part": null,
+          "qty": 0,
+          "label": "Works"
+        },
+        {
+          "id": "cracked_panel",
+          "p": 0.3,
+          "part": null,
+          "qty": 0,
+          "label": "Cracked panel (not repairable)"
+        }
+      ],
+      "parts": [
+        {
+          "part": "board_lot",
+          "min": 1,
+          "max": 1,
+          "chance": 1.0
+        },
+        {
+          "part": "cable",
+          "min": 2,
+          "max": 2,
+          "chance": 0.8
+        },
+        {
+          "part": "steel",
+          "min": 2,
+          "max": 2,
+          "chance": 1.0
+        },
+        {
+          "part": "plastic_sorted",
+          "min": 4,
+          "max": 4,
+          "chance": 1.0
+        },
+        {
+          "part": "aluminum",
+          "min": 1,
+          "max": 1,
+          "chance": 1.0
+        },
+        {
+          "part": "psu_small",
+          "min": 1,
+          "max": 1,
+          "chance": 0.6
+        }
+      ],
+      "scrap": {
+        "plastic_sorted": 5,
+        "steel": 2,
+        "aluminum": 1,
+        "board_lot": 1
+      },
+      "fasteners": {
+        "count": 6,
+        "tool": "phillips"
+      },
+      "hazards": [],
+      "collectorInterest": "low",
+      "notes": "",
+      "category": "computing"
+    },
+    {
+      "id": "cd_player",
+      "name": "CD player",
+      "rarity": "common",
+      "weight": "S",
+      "baseValue": 12,
+      "conditionRange": [
+        0.15,
+        0.7
+      ],
+      "cleanlinessRange": [
+        0.05,
+        0.4
+      ],
+      "routes": [
+        "as_is",
+        "clean",
+        "test",
+        "repair",
+        "dismantle",
+        "recycle"
+      ],
+      "faults": [
+        {
+          "id": "dead_laser",
+          "p": 0.4,
+          "part": "lens_assembly",
+          "qty": 1,
+          "label": "Dead laser"
+        },
+        {
+          "id": "none",
+          "p": 0.6,
+          "part": null,
+          "qty": 0,
+          "label": "Works"
+        }
+      ],
+      "parts": [
+        {
+          "part": "lens_assembly",
+          "min": 1,
+          "max": 1,
+          "chance": 0.7
+        },
+        {
+          "part": "motor_small",
+          "min": 1,
+          "max": 1,
+          "chance": 0.9
+        },
+        {
+          "part": "board_lot",
+          "min": 1,
+          "max": 1,
+          "chance": 1.0
+        },
+        {
+          "part": "steel",
+          "min": 1,
+          "max": 1,
+          "chance": 1.0
+        },
+        {
+          "part": "plastic_sorted",
+          "min": 2,
+          "max": 2,
+          "chance": 1.0
+        },
+        {
+          "part": "cable",
+          "min": 1,
+          "max": 1,
+          "chance": 0.5
+        }
+      ],
+      "scrap": {
+        "plastic_sorted": 2,
+        "steel": 1,
+        "board_lot": 1
+      },
+      "fasteners": {
+        "count": 5,
+        "tool": "phillips"
+      },
+      "hazards": [],
+      "collectorInterest": "low",
+      "notes": "Teaches that salvaged lens beats shop-bought lens for repair margin.",
+      "category": "audio"
+    },
+    {
+      "id": "desktop_pc",
+      "name": "Desktop PC",
+      "rarity": "uncommon",
+      "weight": "L",
+      "baseValue": 30,
+      "conditionRange": [
+        0.2,
+        0.7
+      ],
+      "cleanlinessRange": [
+        0.05,
+        0.45
+      ],
+      "routes": [
+        "as_is",
+        "clean",
+        "test",
+        "repair",
+        "dismantle",
+        "recycle"
+      ],
+      "faults": [
+        {
+          "id": "bad_psu",
+          "p": 0.3,
+          "part": "psu_unit",
+          "qty": 1,
+          "label": "Dead power supply"
+        },
+        {
+          "id": "bad_ram",
+          "p": 0.2,
+          "part": "ram_module",
+          "qty": 1,
+          "label": "Bad memory"
+        },
+        {
+          "id": "bad_drive",
+          "p": 0.2,
+          "part": "hard_drive",
+          "qty": 1,
+          "label": "Dead drive"
+        },
+        {
+          "id": "none",
+          "p": 0.3,
+          "part": null,
+          "qty": 0,
+          "label": "Works"
+        }
+      ],
+      "parts": [
+        {
+          "part": "psu_unit",
+          "min": 1,
+          "max": 1,
+          "chance": 0.7
+        },
+        {
+          "part": "ram_module",
+          "min": 2,
+          "max": 2,
+          "chance": 0.6
+        },
+        {
+          "part": "hard_drive",
+          "min": 1,
+          "max": 1,
+          "chance": 0.5
+        },
+        {
+          "part": "fan_unit",
+          "min": 1,
+          "max": 2,
+          "chance": 0.7
+        },
+        {
+          "part": "steel",
+          "min": 3,
+          "max": 3,
+          "chance": 1.0
+        },
+        {
+          "part": "board_lot",
+          "min": 1,
+          "max": 2,
+          "chance": 0.8
+        },
+        {
+          "part": "cable",
+          "min": 2,
+          "max": 2,
+          "chance": 0.9
+        }
+      ],
+      "scrap": {
+        "steel": 5,
+        "plastic_sorted": 2,
+        "board_lot": 2,
+        "aluminum": 1
+      },
+      "fasteners": {
+        "count": 8,
+        "tool": "phillips"
+      },
+      "hazards": [],
+      "collectorInterest": "low",
+      "notes": "Many valuable parts; best showcase of test -> targeted repair.",
+      "category": "computing"
+    },
+    {
+      "id": "game_console_old",
+      "name": "Old game console",
+      "rarity": "uncommon",
+      "weight": "M",
+      "baseValue": 40,
+      "conditionRange": [
+        0.15,
+        0.65
+      ],
+      "cleanlinessRange": [
+        0.05,
+        0.4
+      ],
+      "routes": [
+        "as_is",
+        "clean",
+        "test",
+        "repair",
+        "dismantle",
+        "recycle"
+      ],
+      "faults": [
+        {
+          "id": "dead_laser",
+          "p": 0.3,
+          "part": "lens_assembly",
+          "qty": 1,
+          "label": "Dead disc drive laser"
+        },
+        {
+          "id": "bad_caps",
+          "p": 0.4,
+          "part": "capacitor_kit",
+          "qty": 2,
+          "label": "Failed capacitors"
+        },
+        {
+          "id": "dead_board",
+          "p": 0.15,
+          "part": null,
+          "qty": 0,
+          "label": "Dead board (not repairable)"
+        },
+        {
+          "id": "none",
+          "p": 0.15,
+          "part": null,
+          "qty": 0,
+          "label": "Works"
+        }
+      ],
+      "parts": [
+        {
+          "part": "lens_assembly",
+          "min": 1,
+          "max": 1,
+          "chance": 0.6
+        },
+        {
+          "part": "board_lot",
+          "min": 2,
+          "max": 2,
+          "chance": 1.0
+        },
+        {
+          "part": "psu_small",
+          "min": 1,
+          "max": 1,
+          "chance": 0.7
+        },
+        {
+          "part": "plastic_sorted",
+          "min": 3,
+          "max": 3,
+          "chance": 1.0
+        },
+        {
+          "part": "steel",
+          "min": 1,
+          "max": 1,
+          "chance": 1.0
+        },
+        {
+          "part": "cable",
+          "min": 2,
+          "max": 2,
+          "chance": 0.8
+        },
+        {
+          "part": "motor_small",
+          "min": 1,
+          "max": 1,
+          "chance": 0.6
+        }
+      ],
+      "scrap": {
+        "plastic_sorted": 3,
+        "steel": 1,
+        "board_lot": 2
+      },
+      "fasteners": {
+        "count": 6,
+        "tool": "security"
+      },
+      "hazards": [],
+      "collectorInterest": "medium",
+      "notes": "High upside, high repair cost. Needs security bits.",
+      "category": "gaming"
+    },
+    {
+      "id": "camcorder",
+      "name": "Camcorder",
+      "rarity": "uncommon",
+      "weight": "S",
+      "baseValue": 28,
+      "conditionRange": [
+        0.15,
+        0.65
+      ],
+      "cleanlinessRange": [
+        0.05,
+        0.4
+      ],
+      "routes": [
+        "as_is",
+        "clean",
+        "test",
+        "repair",
+        "dismantle",
+        "recycle"
+      ],
+      "faults": [
+        {
+          "id": "dead_lens",
+          "p": 0.35,
+          "part": "lens_assembly",
+          "qty": 1,
+          "label": "Jammed lens"
+        },
+        {
+          "id": "bad_caps",
+          "p": 0.35,
+          "part": "capacitor_kit",
+          "qty": 1,
+          "label": "Failed capacitor"
+        },
+        {
+          "id": "none",
+          "p": 0.3,
+          "part": null,
+          "qty": 0,
+          "label": "Works"
+        }
+      ],
+      "parts": [
+        {
+          "part": "lens_assembly",
+          "min": 1,
+          "max": 1,
+          "chance": 0.9
+        },
+        {
+          "part": "motor_small",
+          "min": 1,
+          "max": 1,
+          "chance": 0.7
+        },
+        {
+          "part": "board_lot",
+          "min": 1,
+          "max": 1,
+          "chance": 1.0
+        },
+        {
+          "part": "plastic_sorted",
+          "min": 2,
+          "max": 2,
+          "chance": 1.0
+        },
+        {
+          "part": "cable",
+          "min": 1,
+          "max": 1,
+          "chance": 0.9
+        },
+        {
+          "part": "screen_small",
+          "min": 1,
+          "max": 1,
+          "chance": 0.4
+        }
+      ],
+      "scrap": {
+        "plastic_sorted": 2,
+        "board_lot": 1,
+        "steel": 1
+      },
+      "fasteners": {
+        "count": 7,
+        "tool": "security"
+      },
+      "hazards": [],
+      "collectorInterest": "medium",
+      "notes": "",
+      "category": "imaging"
+    },
+    {
+      "id": "hifi_amplifier",
+      "name": "Hi-fi amplifier",
+      "rarity": "uncommon",
+      "weight": "M",
+      "baseValue": 32,
+      "conditionRange": [
+        0.15,
+        0.7
+      ],
+      "cleanlinessRange": [
+        0.05,
+        0.45
+      ],
+      "routes": [
+        "as_is",
+        "clean",
+        "test",
+        "repair",
+        "dismantle",
+        "recycle"
+      ],
+      "faults": [
+        {
+          "id": "blown_caps",
+          "p": 0.45,
+          "part": "capacitor_kit",
+          "qty": 2,
+          "label": "Blown capacitors"
+        },
+        {
+          "id": "dirty_controls",
+          "p": 0.25,
+          "part": null,
+          "qty": 0,
+          "label": "Dirty controls (cleaning fixes it)"
+        },
+        {
+          "id": "none",
+          "p": 0.3,
+          "part": null,
+          "qty": 0,
+          "label": "Works"
+        }
+      ],
+      "parts": [
+        {
+          "part": "transformer",
+          "min": 2,
+          "max": 2,
+          "chance": 0.8
+        },
+        {
+          "part": "knob_set",
+          "min": 1,
+          "max": 1,
+          "chance": 1.0
+        },
+        {
+          "part": "aluminum",
+          "min": 3,
+          "max": 3,
+          "chance": 1.0
+        },
+        {
+          "part": "copper_wire",
+          "min": 4,
+          "max": 4,
+          "chance": 1.0
+        },
+        {
+          "part": "board_lot",
+          "min": 2,
+          "max": 2,
+          "chance": 1.0
+        },
+        {
+          "part": "steel",
+          "min": 2,
+          "max": 2,
+          "chance": 1.0
+        },
+        {
+          "part": "capacitor_kit",
+          "min": 1,
+          "max": 1,
+          "chance": 0.5
+        }
+      ],
+      "scrap": {
+        "aluminum": 3,
+        "steel": 2,
+        "copper_wire": 2,
+        "board_lot": 1
+      },
+      "fasteners": {
+        "count": 8,
+        "tool": "phillips"
+      },
+      "hazards": [],
+      "collectorInterest": "medium",
+      "notes": "",
+      "category": "audio"
+    },
+    {
+      "id": "vintage_computer",
+      "name": "Vintage computer",
+      "rarity": "rare",
+      "weight": "L",
+      "baseValue": 90,
+      "conditionRange": [
+        0.1,
+        0.5
+      ],
+      "cleanlinessRange": [
+        0,
+        0.35
+      ],
+      "routes": [
+        "as_is",
+        "clean",
+        "test",
+        "repair",
+        "dismantle",
+        "recycle"
+      ],
+      "faults": [
+        {
+          "id": "dead_psu",
+          "p": 0.3,
+          "part": "psu_unit",
+          "qty": 1,
+          "label": "Dead power supply"
+        },
+        {
+          "id": "bad_caps",
+          "p": 0.3,
+          "part": "capacitor_kit",
+          "qty": 3,
+          "label": "Failed capacitors"
+        },
+        {
+          "id": "dead_board",
+          "p": 0.2,
+          "part": null,
+          "qty": 0,
+          "label": "Dead board (not repairable)"
+        },
+        {
+          "id": "none",
+          "p": 0.2,
+          "part": null,
+          "qty": 0,
+          "label": "Works"
+        }
+      ],
+      "parts": [
+        {
+          "part": "board_lot",
+          "min": 3,
+          "max": 3,
+          "chance": 1.0
+        },
+        {
+          "part": "rare_chip",
+          "min": 1,
+          "max": 1,
+          "chance": 0.6
+        },
+        {
+          "part": "psu_unit",
+          "min": 1,
+          "max": 1,
+          "chance": 0.5
+        },
+        {
+          "part": "steel",
+          "min": 4,
+          "max": 4,
+          "chance": 1.0
+        },
+        {
+          "part": "plastic_sorted",
+          "min": 4,
+          "max": 4,
+          "chance": 1.0
+        }
+      ],
+      "scrap": {
+        "steel": 5,
+        "plastic_sorted": 4,
+        "board_lot": 3
+      },
+      "fasteners": {
+        "count": 10,
+        "tool": "security"
+      },
+      "hazards": [],
+      "collectorInterest": "high",
+      "notes": "UI must warn: collectors pay far more intact.",
+      "category": "computing"
+    },
+    {
+      "id": "collectible_handheld",
+      "name": "Collectible handheld",
+      "rarity": "rare",
+      "weight": "S",
+      "baseValue": 60,
+      "conditionRange": [
+        0.1,
+        0.6
+      ],
+      "cleanlinessRange": [
+        0,
+        0.35
+      ],
+      "routes": [
+        "as_is",
+        "clean",
+        "test",
+        "repair",
+        "dismantle",
+        "recycle"
+      ],
+      "faults": [
+        {
+          "id": "bad_caps",
+          "p": 0.3,
+          "part": "capacitor_kit",
+          "qty": 1,
+          "label": "Failed capacitor"
+        },
+        {
+          "id": "dead_screen",
+          "p": 0.3,
+          "part": "screen_small",
+          "qty": 1,
+          "label": "Dead screen"
+        },
+        {
+          "id": "corroded_board",
+          "p": 0.2,
+          "part": null,
+          "qty": 0,
+          "label": "Corroded board (not repairable)"
+        },
+        {
+          "id": "none",
+          "p": 0.2,
+          "part": null,
+          "qty": 0,
+          "label": "Works"
+        }
+      ],
+      "parts": [
+        {
+          "part": "screen_small",
+          "min": 1,
+          "max": 1,
+          "chance": 0.6
+        },
+        {
+          "part": "board_lot",
+          "min": 1,
+          "max": 1,
+          "chance": 1.0
+        },
+        {
+          "part": "plastic_sorted",
+          "min": 2,
+          "max": 2,
+          "chance": 1.0
+        },
+        {
+          "part": "cable",
+          "min": 1,
+          "max": 1,
+          "chance": 0.9
+        }
+      ],
+      "scrap": {
+        "plastic_sorted": 2,
+        "board_lot": 1
+      },
+      "fasteners": {
+        "count": 6,
+        "tool": "security"
+      },
+      "hazards": [],
+      "collectorInterest": "high",
+      "notes": "",
+      "category": "gaming"
+    },
+    {
+      "id": "industrial_control_board",
+      "name": "Industrial control board",
+      "rarity": "rare",
+      "weight": "S",
+      "baseValue": 50,
+      "conditionRange": [
+        0.2,
+        0.8
+      ],
+      "cleanlinessRange": [
+        0.05,
+        0.4
+      ],
+      "routes": [
+        "as_is",
+        "clean",
+        "test",
+        "repair",
+        "dismantle",
+        "recycle"
+      ],
+      "faults": [
+        {
+          "id": "bad_caps",
+          "p": 0.3,
+          "part": "capacitor_kit",
+          "qty": 2,
+          "label": "Failed capacitors"
+        },
+        {
+          "id": "none",
+          "p": 0.7,
+          "part": null,
+          "qty": 0,
+          "label": "Works (only a tester will tell)"
+        }
+      ],
+      "parts": [
+        {
+          "part": "rare_chip",
+          "min": 1,
+          "max": 1,
+          "chance": 0.7
+        },
+        {
+          "part": "board_lot",
+          "min": 2,
+          "max": 2,
+          "chance": 1.0
+        },
+        {
+          "part": "aluminum",
+          "min": 1,
+          "max": 1,
+          "chance": 1.0
+        },
+        {
+          "part": "copper_wire",
+          "min": 2,
+          "max": 2,
+          "chance": 1.0
+        }
+      ],
+      "scrap": {
+        "board_lot": 2,
+        "aluminum": 1
+      },
+      "fasteners": {
+        "count": 4,
+        "tool": "phillips"
+      },
+      "hazards": [],
+      "collectorInterest": "medium",
+      "notes": "Looks like junk until tested.",
+      "category": "industrial"
+    },
+    {
+      "id": "crt_display",
+      "name": "CRT display",
+      "rarity": "hazard",
+      "weight": "L",
+      "baseValue": 0,
+      "conditionRange": [
+        0.2,
+        0.6
+      ],
+      "cleanlinessRange": [
+        0,
+        0.5
+      ],
+      "routes": [
+        "hazard_pickup"
+      ],
+      "faults": [
+        {
+          "id": "none",
+          "p": 1.0,
+          "part": null,
+          "qty": 0,
+          "label": ""
+        }
+      ],
+      "parts": [],
+      "scrap": {},
+      "fasteners": {
+        "count": 0,
+        "tool": "phillips"
+      },
+      "hazards": [
+        "crt_glass"
+      ],
+      "collectorInterest": "low",
+      "notes": "Specialist pickup only. No teardown interaction exists or may be added.",
+      "pickupPayout": 6,
+      "category": "hazard"
+    },
+    {
+      "id": "phone_with_battery",
+      "name": "Phone with battery",
+      "rarity": "hazard",
+      "weight": "S",
+      "baseValue": 10,
+      "conditionRange": [
+        0.1,
+        0.6
+      ],
+      "cleanlinessRange": [
+        0,
+        0.5
+      ],
+      "routes": [
+        "hazard_pickup",
+        "safe_battery_removal"
+      ],
+      "faults": [
+        {
+          "id": "none",
+          "p": 1.0,
+          "part": null,
+          "qty": 0,
+          "label": ""
+        }
+      ],
+      "parts": [
+        {
+          "part": "screen_small",
+          "min": 1,
+          "max": 1,
+          "chance": 0.3
+        },
+        {
+          "part": "board_lot",
+          "min": 1,
+          "max": 1,
+          "chance": 1.0
+        },
+        {
+          "part": "plastic_sorted",
+          "min": 1,
+          "max": 1,
+          "chance": 1.0
+        }
+      ],
+      "scrap": {
+        "plastic_sorted": 1,
+        "board_lot": 1
+      },
+      "fasteners": {
+        "count": 0,
+        "tool": "phillips"
+      },
+      "hazards": [
+        "battery"
+      ],
+      "collectorInterest": "low",
+      "notes": "Pickup pays flat fee. After 'battery_cage' upgrade, a single confirmed action removes battery to the special bin; body continues as_is/dismantle/recycle (value = baseValue).",
+      "pickupPayout": 4,
+      "category": "mobile"
+    },
+    {
+      "id": "laptop_old",
+      "name": "Old laptop",
+      "rarity": "hazard",
+      "weight": "M",
+      "baseValue": 24,
+      "conditionRange": [
+        0.1,
+        0.6
+      ],
+      "cleanlinessRange": [
+        0.05,
+        0.45
+      ],
+      "routes": [
+        "hazard_pickup",
+        "safe_battery_removal"
+      ],
+      "faults": [
+        {
+          "id": "none",
+          "p": 1.0,
+          "part": null,
+          "qty": 0,
+          "label": ""
+        }
+      ],
+      "parts": [
+        {
+          "part": "ram_module",
+          "min": 1,
+          "max": 1,
+          "chance": 0.6
+        },
+        {
+          "part": "hard_drive",
+          "min": 1,
+          "max": 1,
+          "chance": 0.5
+        },
+        {
+          "part": "screen_small",
+          "min": 1,
+          "max": 1,
+          "chance": 0.4
+        },
+        {
+          "part": "board_lot",
+          "min": 2,
+          "max": 2,
+          "chance": 1.0
+        },
+        {
+          "part": "aluminum",
+          "min": 1,
+          "max": 1,
+          "chance": 1.0
+        },
+        {
+          "part": "plastic_sorted",
+          "min": 3,
+          "max": 3,
+          "chance": 1.0
+        },
+        {
+          "part": "fan_unit",
+          "min": 1,
+          "max": 1,
+          "chance": 0.7
+        }
+      ],
+      "scrap": {
+        "aluminum": 1,
+        "plastic_sorted": 3,
+        "board_lot": 2
+      },
+      "fasteners": {
+        "count": 10,
+        "tool": "phillips"
+      },
+      "hazards": [
+        "battery"
+      ],
+      "collectorInterest": "low",
+      "notes": "Same battery rule as phone. Body value = baseValue once battery is removed.",
+      "pickupPayout": 5,
+      "category": "computing"
+    }
+  ]
+}

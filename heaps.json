@@ -1,0 +1,96 @@
+{
+  "_note": "Heaps are seeded, finite, authored-layout piles. Seed values are assigned at runtime (new game picks a random seed per heap and stores it in the save).",
+  "heaps": [
+    {
+      "id": "heap_1",
+      "name": "Back Lot",
+      "tutorial": true,
+      "itemCount": 40,
+      "layers": 4,
+      "startingBolts": 10,
+      "spawnWeights": {
+        "keyboard": 10,
+        "power_supply": 8,
+        "router": 8,
+        "speaker": 8,
+        "printer": 7,
+        "table_radio": 8,
+        "desk_fan": 8,
+        "lcd_monitor": 7,
+        "cd_player": 6,
+        "desktop_pc": 5,
+        "game_console_old": 2,
+        "camcorder": 2,
+        "hifi_amplifier": 2,
+        "vintage_computer": 1,
+        "collectible_handheld": 1,
+        "industrial_control_board": 1,
+        "crt_display": 3,
+        "phone_with_battery": 3,
+        "laptop_old": 2
+      },
+      "guaranteedTopLayer": [
+        "keyboard",
+        "table_radio",
+        "desk_fan"
+      ],
+      "guaranteedPresent": {
+        "crt_display": 1,
+        "phone_with_battery": 1,
+        "vintage_computer": 1
+      },
+      "notes": "Tutorial heap: first three accessible items are fixed so the first minute is identical for every player."
+    },
+    {
+      "id": "heap_2",
+      "name": "Office Clear-out",
+      "tutorial": false,
+      "itemCount": 50,
+      "layers": 5,
+      "startingBolts": 0,
+      "spawnWeights": {
+        "keyboard": 8,
+        "power_supply": 8,
+        "router": 9,
+        "speaker": 5,
+        "printer": 9,
+        "lcd_monitor": 10,
+        "desktop_pc": 9,
+        "laptop_old": 6,
+        "phone_with_battery": 5,
+        "crt_display": 4,
+        "hifi_amplifier": 1,
+        "industrial_control_board": 2,
+        "camcorder": 1
+      },
+      "guaranteedTopLayer": [],
+      "guaranteedPresent": {},
+      "notes": "Unlocked after heap_1 is cleared. Computer-heavy theme."
+    },
+    {
+      "id": "heap_3",
+      "name": "Estate Sale Leftovers",
+      "tutorial": false,
+      "itemCount": 50,
+      "layers": 5,
+      "startingBolts": 0,
+      "spawnWeights": {
+        "table_radio": 9,
+        "hifi_amplifier": 6,
+        "speaker": 8,
+        "cd_player": 8,
+        "camcorder": 5,
+        "game_console_old": 4,
+        "vintage_computer": 2,
+        "collectible_handheld": 2,
+        "desk_fan": 6,
+        "keyboard": 3,
+        "crt_display": 4,
+        "phone_with_battery": 3
+      },
+      "guaranteedTopLayer": [],
+      "guaranteedPresent": {},
+      "notes": "Audio/retro theme with higher rarity chance."
+    }
+  ]
+}
